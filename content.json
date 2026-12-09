@@ -1,0 +1,92 @@
+{
+  "groups": [
+    [
+      "Enerji ve güç sistemleri",
+      "pano",
+      [
+        [
+          "Yüksek Gerilim İşletme Sorumluluğu",
+          "Yüksek gerilim tesisinin işletme koşulları ve teknik takip ihtiyaçları değerlendirilir."
+        ],
+        [
+          "Kompanzasyon Takibi",
+          "Reaktif güç dengesi ve kompanzasyon panosunun çalışma durumu izlenir."
+        ],
+        [
+          "Solar Enerji (Güneş Enerji) Tesisleri",
+          "Çatı veya arazi koşulları ile tüketim ihtiyacı birlikte ele alınarak fotovoltaik sistemin kapsamı belirlenir."
+        ],
+        [
+          "Yüksek Gerilim Tesisleri",
+          "Enerji beslemesi, trafo ve dağıtım sistemlerinin proje ve uygulama ihtiyaçları belirlenir."
+        ]
+      ]
+    ],
+    [
+      "Proje ve bina teknolojileri",
+      "cizim",
+      [
+        [
+          "İç Tesisat (Son Durum) Proje Çizimi",
+          "Yerinde incelenen elektrik tesisatının son durumu mimari planlar üzerine işlenir."
+        ],
+        [
+          "Kuvvetli Akım Tesisatları",
+          "Aydınlatma, priz ve güç dağıtımının yapının kullanımına uygun yerleşimi planlanır."
+        ],
+        [
+          "Zayıf Akım Tesisleri",
+          "İletişim, veri ve sinyal altyapısı için sistemlerin yerleşimi ve kablo güzergâhları değerlendirilir."
+        ],
+        [
+          "Akıllı Ev Sistemleri",
+          "Aydınlatma, perde ve iklimlendirme için yaşam alışkanlıklarına uygun kontrol senaryoları oluşturulur."
+        ]
+      ]
+    ],
+    [
+      "Ölçüm ve kontrol",
+      "konut",
+      [
+        [
+          "Topraklama Ölçümü",
+          "Topraklama sisteminin ölçüm noktaları incelenerek saha değerleri kayıt altına alınır."
+        ],
+        [
+          "Elektrik İç Tesisat Kontrolü",
+          "Yapının elektrik tesisatı, dağıtım panoları ve koruma düzenleri birlikte incelenir."
+        ],
+        [
+          "Artık Akım Anahtarı (Kaçak Akım Rölesi) Testi",
+          "Koruma düzeninin açma davranışı uygun test ekipmanıyla değerlendirilir."
+        ],
+        [
+          "Dış Yıldırımlık (Paratoner) Ölçümü",
+          "Dış yıldırımlık sisteminin bağlantıları ve topraklama düzeni saha ölçümleriyle değerlendirilir."
+        ]
+      ]
+    ]
+  ],
+  "stats": [
+    24,
+    18
+  ],
+  "hours": "",
+  "pricing": {
+    "types": {
+      "Konut": 1,
+      "Ticari yapı": 1.25,
+      "Endüstriyel tesis": 1.6
+    },
+    "scope": {
+      "Temel": 0.8,
+      "Standart": 1,
+      "Gelişmiş": 1.35
+    },
+    "base": 5000,
+    "area": 160,
+    "points": 420,
+    "lower": 0.85,
+    "upper": 1.2
+  }
+}
